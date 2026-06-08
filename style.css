@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body { /* Selects the whole visible page */
+  font-family: Arial, sans-serif; /* Sets the text style */
+  background:grey; /* Sets the page background color */
+  display: flex; /* Turns the body into a flexible layout */
+  justify-content: center; /* Centers the box from left to right */
+  align-items: center; /* Centers the box from top to bottom */
+  height: 100vh; /* Makes the body as tall as the full screen */
+}
+
+.counter-box { /* Selects the div with class="counter-box" */
+  background: rgb(121, 176, 209); /* Makes the box background white */
+  padding: 100px 100px; /* Adds space inside the box */
+  text-align: center; /* Centers the text inside the box */
+  border-radius: 10px; /* Rounds the corners of the box */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Adds a soft shadow */
+}
+
+#counter { /* Selects the element with id="count" */
+  font-size: 40px; /* Makes the number large */
+  font-weight: bold; /* Makes the number thick/bold */
+}
+
+button { /* Selects all buttons */
+  background: #2563eb; /* Sets the button background color */
+  color: rgb(240, 239, 239); /* Sets the button text color */
+  padding: 10px 16px; /* Adds space inside each button */
+  margin: 5px; /* Adds space outside each button */
+  border: none; /* Removes the default button border */
+  border-radius: 6px; /* Rounds the button corners */
+  cursor: pointer; /* Changes the mouse cursor to a hand when hovering */
+  
+}
+
+button:hover { /* Selects a button only when the mouse is over it */
+  background: #1d4ed8; /* Changes the button color on hover */
+}
